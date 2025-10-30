@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Allow all USB devices; refine with specific vendor/product if needed -->
+    <usb-device vendor-id="0" product-id="0"/>
+    <!-- Example: <usb-device vendor-id="1659" product-id="8965"/> -->
+    <!-- HID class match -->
+    <usb-device class="3"/>
+</resources>
+
+

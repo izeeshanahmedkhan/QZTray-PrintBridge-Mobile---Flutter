@@ -1,0 +1,53 @@
+name: qz_tray_print_bridge_mobile
+description: Flutter mobile application implementing QZ Tray WebSocket protocol for browser-based printing. Enables web applications to print directly to mobile-connected printers.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.0
+  
+  # Storage
+  shared_preferences: ^2.2.0
+  
+  # WebSocket
+  web_socket_channel: ^2.4.0
+  
+  # Network
+  network_info_plus: ^4.1.0
+  
+  # Bluetooth
+  flutter_blue_plus: ^1.20.0
+  
+  # Printing
+  printing: ^5.12.0
+  
+  # Background Services
+  flutter_background_service: ^5.0.0
+  flutter_background_service_android: ^6.3.1
+  flutter_local_notifications: ^19.5.0
+  
+  # JSON & Utilities
+  json_annotation: ^4.8.1
+  uuid: ^4.2.0
+  crypto: ^3.0.3
+  
+  # File System
+  path_provider: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.0
+  json_serializable: ^6.7.0
+
+flutter:
+  uses-material-design: true
+
